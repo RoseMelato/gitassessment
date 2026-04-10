@@ -1,0 +1,5 @@
+1. Created a new reopo on github called gitassessmeent and initialized it with a description and a README
+cloned the repo on my local machine by runnig: git clone https://github.com/RoseMelato/gitassessment.git
+opened the repository in my local machine and added the file: 
+added a documentation.txt file to documents steps taken to comlete the assessment
+added the index file with 
